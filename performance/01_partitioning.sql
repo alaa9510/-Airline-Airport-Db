@@ -1,13 +1,6 @@
--- =============================================================
--- FILE: performance/01_partitioning.sql
--- DESC: Range partitioning on large tables and materialized views
---       for common reporting queries
--- NOTE: Run as airdb_owner; requires Oracle Partitioning option
--- =============================================================
 
--- ---------------------------------------------------------------
--- PARTITIONED version of FLIGHTS
--- (Replace the original table with this for large deployments)
+
+
 -- ---------------------------------------------------------------
 -- Range partition by year of scheduled_departure
 -- Each year gets its own partition; pre-create a few years
