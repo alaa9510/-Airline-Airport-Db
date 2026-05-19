@@ -1,0 +1,17 @@
+# Oracle / SQL*Plus logs and spool files
+*.log
+*.lst
+*.spl
+spool/
+
+# Editor temp files
+*.swp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Sensitive config (never commit)
+*.env
+secrets.sql
+credentials.sql

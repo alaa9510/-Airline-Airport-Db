@@ -1,0 +1,42 @@
+-- =============================================================
+-- FILE: schema/01_sequences.sql
+-- DESC: All auto-increment sequences for primary keys
+-- =============================================================
+
+-- Countries
+CREATE SEQUENCE seq_country_id      START WITH 1 INCREMENT BY 1 NOCACHE NOCYCLE;
+
+-- Airports & Infrastructure
+CREATE SEQUENCE seq_airport_id      START WITH 1 INCREMENT BY 1 NOCACHE NOCYCLE;
+CREATE SEQUENCE seq_gate_id         START WITH 1 INCREMENT BY 1 NOCACHE NOCYCLE;
+CREATE SEQUENCE seq_terminal_id     START WITH 1 INCREMENT BY 1 NOCACHE NOCYCLE;
+
+-- Airlines & Fleet
+CREATE SEQUENCE seq_airline_id      START WITH 1  INCREMENT BY 1 NOCACHE NOCYCLE;
+CREATE SEQUENCE seq_aircraft_id     START WITH 1  INCREMENT BY 1 NOCACHE NOCYCLE;
+
+-- Flights
+CREATE SEQUENCE seq_flight_id       START WITH 1000 INCREMENT BY 1 NOCACHE NOCYCLE;
+
+-- Passengers
+CREATE SEQUENCE seq_passenger_id    START WITH 100000 INCREMENT BY 1 NOCACHE NOCYCLE;
+CREATE SEQUENCE seq_freq_flyer_no   START WITH 10000000 INCREMENT BY 1 NOCACHE NOCYCLE;
+
+-- Bookings & Boarding
+CREATE SEQUENCE seq_booking_id      START WITH 200000 INCREMENT BY 1 NOCACHE NOCYCLE;
+CREATE SEQUENCE seq_bpass_id        START WITH 300000 INCREMENT BY 1 NOCACHE NOCYCLE;
+CREATE SEQUENCE seq_baggage_id      START WITH 400000 INCREMENT BY 1 NOCACHE NOCYCLE;
+
+-- Crew
+CREATE SEQUENCE seq_crew_id         START WITH 5000 INCREMENT BY 1 NOCACHE NOCYCLE;
+CREATE SEQUENCE seq_flight_crew_id  START WITH 1    INCREMENT BY 1 NOCACHE NOCYCLE;
+
+-- Returnees & Immigration
+CREATE SEQUENCE seq_returnee_id     START WITH 1 INCREMENT BY 1 NOCACHE NOCYCLE;
+CREATE SEQUENCE seq_immigration_id  START WITH 1 INCREMENT BY 1 NOCACHE NOCYCLE;
+CREATE SEQUENCE seq_visa_id         START WITH 1 INCREMENT BY 1 NOCACHE NOCYCLE;
+
+-- Audit
+CREATE SEQUENCE seq_audit_id        START WITH 1 INCREMENT BY 1 NOCACHE NOCYCLE;
+
+COMMIT;
